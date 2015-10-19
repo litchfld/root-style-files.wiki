@@ -1,5 +1,5 @@
 ## Colour Palettes for z-axis
-File palettes.C defines a function `SetUserPalette(int)` that can change the palette according to need.
+File [palettes.C](https://github.com/litchfld/root-style-files/blob/master/palettes.C) defines a function `SetUserPalette(int)` that can change the palette according to need.
 * Palette 1 is a variation of the standard **Rainbow** palette.  I tried to reduce the "band effect" common to this kind of palette where the yellow and turquoise stand out too much. <br>
   ![Rainbow palette](https://github.com/litchfld/root-style-files/blob/master/examples/palette_1.png)
 * Palette 2 is the **Blue-White-Red** palette for showing variations over \[-1, 1\] (e.g. covariance matrices) <br>
