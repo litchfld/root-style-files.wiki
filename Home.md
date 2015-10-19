@@ -1,4 +1,4 @@
-`goto` [the repository](https://github.com/litchfld/root-style-files)
+[**`goto`** the repo](https://github.com/litchfld/root-style-files)
 ***
 Welcome to the root-style-files wiki! 
 
