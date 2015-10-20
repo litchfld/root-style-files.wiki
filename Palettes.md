@@ -13,10 +13,14 @@ File [palettes.C](https://github.com/litchfld/root-style-files/blob/master/palet
 * Palette 6 is my homebrew attempt at **Colourblind** palette.  It is designed to be about as good (or about as bad) for normal colour vision and all types of colour-blindness.  An obvious alternative is to use a greyscale palette, or anything without any tone variation.<br>
   ![Colourblind palette](https://github.com/litchfld/root-style-files/blob/master/examples/palette_6.png)
 
-***
-
 ### (Printing to) Black & White
-The next figure shows the six palettes above converted to greyscale.  Beware that the actual result will depend on how the printer does the conversion, in particular some will come out darker/lighter.  If the figure is designed to be greyscale the CubeHelix palette will convert well. The arrangement is
+The next figure shows the six palettes above converted to greyscale.  Beware that the actual result will depend on how the printer does the conversion, in particular some will come out darker/lighter.  If the figure is designed to be greyscale the CubeHelix palette will convert well. The arrangement is<br>
+` 1 3 5` <br>` 2 4 6`   
+The rainbow and red-blue palettes will not work well in greyscale, but the luminosity-based ones are reasonable.
+![Converted to greyscale](https://github.com/litchfld/root-style-files/blob/master/examples/palette_all_bw.png)
 
-` 1 3 5` <br>` 2 4 6`   ![Converted to greyscale](https://github.com/litchfld/root-style-files/blob/master/examples/palette_all_bw.png)
+### Colour-blindness simulations
+Below, the same image as the B&W plot but using colour-blindness [simulations](http://www.color-blindness.com/coblis-color-blindness-simulator/). (Note that simulations are not fully realistic, both because they're a fairly blunt tool and because at some level we're dealing with qualia.)  There are many types of colour-blindness, I picked the 'total' versions for each cone type, and the most common form.  
 
+**Protanopia** and **Deuteranopia** are the most common forms where one kind of cone cell (*L* and *M* respectively) are not providing information (or absent), both are more common in men. **Tritanopia** (*S* cone loss) is rarer in men as it is not an X-chromosome deficiency, but actually the most common 'total' blindness in women. **Deuteranomaly** is partial blindness affecting the *M* cones. While not as severe, it is the most common form overall. 
+![Colour blindness simulations](https://github.com/litchfld/root-style-files/blob/master/examples/Colorblindness.png)
