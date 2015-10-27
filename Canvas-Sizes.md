@@ -1,7 +1,7 @@
 == Standardised aspect ratios ==
 To standardize things a little I use a couple of standard Canvas generation macros
 ```C++
-//Note that a TCanvas (as opposed to a TPad) has an 25 pixel toolbar
+//Note that a TCanvas (as opposed to a TPad) has a 25 pixel toolbar
 //at the top, so add 25 pixels to the height. When picking a canvas 
 //aspect ratio note that the eye is good at judging gradients when  
 //they are ~45 degrees.
@@ -28,5 +28,5 @@ TCanvas* toCanvas(){
 }
 ```
 
-Using these, and a style file that is close to ROOT's modern style I draw the same plot on 4 different canvases:
+Using these (and a style file that is close to ROOT's modern style) I draw the same plot on 4 different canvases:
   
