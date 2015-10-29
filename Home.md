@@ -2,4 +2,4 @@
 ***
 Welcome to the root-style-files wiki! 
 
-Not much here. Try the [[Palettes]] page?
+Not much here. Try the [[Palettes]] or [[Canvas sizes]] page?
