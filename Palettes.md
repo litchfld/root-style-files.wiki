@@ -10,7 +10,7 @@ File [palettes.C](https://github.com/litchfld/root-style-files/blob/master/palet
   ![Reddish palette](https://github.com/litchfld/root-style-files/blob/master/examples/palette_4.png)
 * Palette 5 is the **CubeHelix** palette as featured in ROOT 6.04.  It is primarily a luminosity palette so works well in B&W, but has some colour too.<br>
   ![CubeHelix palette](https://github.com/litchfld/root-style-files/blob/master/examples/palette_5.png)
-* Palette 6 is my homebrew attempt at **Colour-blind** palette.  It is designed to be about as good (but see below) for normal colour vision and all types of colour-blindness.  An obvious alternative is to use a greyscale palette, or anything without any tone variation. Also, I think the *bird* palette in ROOT 6.04 is supposed to be robust to colour-blind perception but I haven't looked into it yet.<br> Looking at he simulations below, and talking to people with colour anomalies, it's probably more charitably described as *bad* for everyone.  In practice I never use it.
+* Palette 6 is my homebrew attempt at **Colour-blind** palette.  It is designed to be about as good (but see below) for normal colour vision and all types of colour-blindness. The end result achieves some measure of fairness by being  *bad* for everyone.  So in practice I never use it and can't reccomend it.   An obvious alternative is to use a greyscale palette, or anything without any tone variation. Also, I think the *bird* palette in ROOT 6.04 is supposed to be robust to colour-blind perception but I haven't looked into it yet.<br> 
   ![Colourblind palette](https://github.com/litchfld/root-style-files/blob/master/examples/palette_6.png)
 
 
